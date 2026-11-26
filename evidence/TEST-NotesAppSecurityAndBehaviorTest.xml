@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.notesapp.NotesAppSecurityAndBehaviorTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-26T12:18:03.695Z" hostname="3a3b8e1a117e" time="28.718">
+  <properties/>
+  <testcase name="homeActivity_backgroundAndResume_doesNotRelockSession" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="26.708"/>
+  <testcase name="lockActivity_correctPin_modeNote_navigatesToEditorWithNoteId" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.335"/>
+  <testcase name="pinStore_defaultsAndPersistsInSharedPreferences" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.212"/>
+  <testcase name="flagSecure_enabledOnHomeAndEditor_notSetOnLockActivity" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.836"/>
+  <testcase name="lockActivity_correctPin_modeApp_navigatesToHomeActivity" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.117"/>
+  <testcase name="lockActivity_wrongPin_rejectsAndClearsInput" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.173"/>
+  <testcase name="inputValidator_rejectsBlankTitlesAndTrimsValidTitles" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.045"/>
+  <testcase name="roomRepository_crudAndSearchOperationsWork" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.088"/>
+  <testcase name="notesAdapter_masksNoteContentAsLocked" classname="com.example.notesapp.NotesAppSecurityAndBehaviorTest" time="0.201"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
